@@ -134,6 +134,7 @@ function formatHourLabel($hour)
             <h1>Rezervasyonlarim</h1>
             <nav class="topbar-links">
                 <a href="index.php">Ana Sayfa</a>
+                <a href="logout.php">Cikis Yap</a>
             </nav>
         </div>
 

@@ -1,22 +1,26 @@
 <?php
+error_reporting(E_ALL);
+ini_set('display_errors', 1);
 
-$host = 'localhost';
-$dbName = 'halisaha_db';
-$username = 'root';
-$password = '';
+$host = '127.0.0.1'; 
+$port = '3307';      
+$db   = 'halisaha_db';
+$user = 'root';
+$pass = ''; 
 $charset = 'utf8mb4';
 
-$dsn = "mysql:host={$host};dbname={$dbName};charset={$charset}";
+$dsn = "mysql:host=$host;port=$port;dbname=$db;charset=$charset";
 
 $options = [
-	PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
-	PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
-	PDO::ATTR_EMULATE_PREPARES => false,
+    PDO::ATTR_ERRMODE            => PDO::ERRMODE_EXCEPTION,
+    PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
+    PDO::ATTR_EMULATE_PREPARES   => false,
 ];
 
 try {
-	$pdo = new PDO($dsn, $username, $password, $options);
-} catch (PDOException $e) {
-	die('Veritabani baglanti hatasi: ' . $e->getMessage());
+     $pdo = new PDO($dsn, $user, $pass, $options);
+} catch (\PDOException $e) {
+     echo "Bağlantı kurulamadı. Hata: " . $e->getMessage();
+     exit;
 }
-
+?>

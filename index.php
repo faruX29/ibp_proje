@@ -35,6 +35,7 @@ try {
                 <a href="index.php">Ana Sayfa</a>
                 <?php if ($isLoggedIn): ?>
                     <a href="my_bookings.php">Rezervasyonlarim</a>
+                    <a href="logout.php">Cikis Yap</a>
                 <?php else: ?>
                     <a href="login.php">Giris Yap</a>
                     <a href="register.php">Kayit Ol</a>

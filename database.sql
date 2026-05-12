@@ -30,7 +30,9 @@ CREATE TABLE IF NOT EXISTS `bookings` (
 		ON DELETE CASCADE ON UPDATE CASCADE
 ) ENGINE=InnoDB;
 
+TRUNCATE TABLE `pitches`;
+
 INSERT INTO `pitches` (`name`, `location`, `price_per_hour`) VALUES
-('Yeşil Vadi Halı Saha', 'Kadıköy, İstanbul', 850.00),
-('Merkez Arena', 'Çankaya, Ankara', 700.00),
-('Sahil Spor Tesisleri', 'Karşıyaka, İzmir', 780.00);
+('100. Yil Hali Saha', 'Karabük, Merkez', 2400.00),
+('Bostanbükü Hali Saha', 'Karabük, Merkez', 2800.00),
+('Safran Hali Saha', 'Karabük, Safranbolu', 3200.00);
